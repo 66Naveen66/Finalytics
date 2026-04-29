@@ -1,0 +1,43 @@
+# Core
+langchain
+openai
+python-dotenv
+pydantic
+
+# PDF Processing
+PyPDF2
+pdfplumber
+
+# NLP & Embeddings
+sentence-transformers
+nltk
+tiktoken
+
+# Vector DB
+chromadb
+
+# Data & Analytics
+pandas
+numpy
+plotly
+
+# Web Scraping (existing)
+beautifulsoup4
+requests
+playwright
+
+# Web UI
+streamlit
+
+# Market Data (Phase 5)
+yfinance
+
+# News Intelligence (Phase 6)
+feedparser
+
+# Report Generation (Phase 10)
+fpdf2
+
+# ML Models (Phase 7)
+scikit-learn
+xgboost

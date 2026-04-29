@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "query": "What was SBI's ROA in FY2023?",
+    "expected_answer": "0.91%",
+    "relevant_docs": ["SBI_Annual_Report_2023"],
+    "type": "fact_retrieval",
+    "difficulty": "easy"
+  },
+  {
+    "id": 2,
+    "query": "What was SBI's Return on Equity in FY2023?",
+    "expected_answer": "13.23%",
+    "relevant_docs": ["SBI_Annual_Report_2023"],
+    "type": "fact_retrieval",
+    "difficulty": "easy"
+  },
+  {
+    "id": 3,
+    "query": "What was HDFC Bank's GNPA ratio in FY2023?",
+    "expected_answer": null,
+    "relevant_docs": ["HDFC_Annual_Report_2023"],
+    "type": "fact_retrieval",
+    "difficulty": "easy"
+  },
+  {
+    "id": 4,
+    "query": "Compare SBI and HDFC Bank's asset quality in FY2023",
+    "expected_answer": null,
+    "relevant_docs": ["SBI_Annual_Report_2023", "HDFC_Annual_Report_2023"],
+    "type": "comparison",
+    "difficulty": "medium"
+  },
+  {
+    "id": 5,
+    "query": "How has SBI's GNPA ratio changed from FY2020 to FY2024?",
+    "expected_answer": null,
+    "relevant_docs": ["SBI_Annual_Report_2020", "SBI_Annual_Report_2021", "SBI_Annual_Report_2022", "SBI_Annual_Report_2023", "SBI_Annual_Report_2024"],
+    "type": "trend_analysis",
+    "difficulty": "hard"
+  },
+  {
+    "id": 6,
+    "query": "What was ICICI Bank's Capital Adequacy Ratio?",
+    "expected_answer": null,
+    "relevant_docs": ["ICICI_Annual_Report_2023"],
+    "type": "fact_retrieval",
+    "difficulty": "easy"
+  },
+  {
+    "id": 7,
+    "query": "What risks did SBI highlight in its 2023 annual report?",
+    "expected_answer": null,
+    "relevant_docs": ["SBI_Annual_Report_2023"],
+    "type": "qualitative",
+    "difficulty": "medium"
+  },
+  {
+    "id": 8,
+    "query": "Which bank had the best Net Interest Margin in FY2023?",
+    "expected_answer": null,
+    "relevant_docs": [],
+    "type": "ranking",
+    "difficulty": "hard"
+  },
+  {
+    "id": 9,
+    "query": "What was Axis Bank's net profit in FY2023?",
+    "expected_answer": null,
+    "relevant_docs": ["Axis_Annual_Report_2023"],
+    "type": "fact_retrieval",
+    "difficulty": "easy"
+  },
+  {
+    "id": 10,
+    "query": "How did SBI's digital banking strategy evolve?",
+    "expected_answer": null,
+    "relevant_docs": ["SBI_Annual_Report_2023"],
+    "type": "qualitative",
+    "difficulty": "medium"
+  }
+]

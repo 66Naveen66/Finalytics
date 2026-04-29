@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FINALYTICS — AI-Powered Financial Intelligence & Risk Decision Platform for Indian Banking">
+  <title>FINALYTICS — AI Financial Intelligence</title>
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+</head>
+<body>
+
+<!-- Ambient Background Glows -->
+<div class="dashboard-bg-glow glow-1"></div>
+<div class="dashboard-bg-glow glow-2"></div>
+<div class="dashboard-bg-glow glow-3"></div>
+
+<div class="app-layout">
+
+  <!-- ═══════════ LEFT SIDEBAR ═══════════ -->
+  <aside class="sidebar">
+
+    <!-- Logo -->
+    <div class="sidebar-logo">
+      <div class="logo-icon">F</div>
+      <div>
+        <h1>FINALYTICS</h1>
+        <div class="version">v3.0 · AI Intelligence</div>
+      </div>
+    </div>
+
+    <!-- Bank Selector -->
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">🏦 Select Bank</div>
+      <select id="bank-selector" class="sidebar-select">
+        <option value="SBI">State Bank of India (SBI)</option>
+        <option value="HDFC">HDFC Bank</option>
+        <option value="ICICI">ICICI Bank</option>
+        <option value="Axis">Axis Bank</option>
+        <option value="Kotak">Kotak Mahindra Bank</option>
+        <option value="BoB">Bank of Baroda (BoB)</option>
+        <option value="PNB">Punjab National Bank (PNB)</option>
+        <option value="Canara">Canara Bank</option>
+        <option value="IndusInd">IndusInd Bank</option>
+        <option value="YES Bank">YES Bank</option>
+      </select>
+    </div>
+
+    <!-- Time Range -->
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">📅 Stock Period</div>
+      <select id="period-selector" class="sidebar-select">
+        <option value="6mo">6 Months</option>
+        <option value="1y" selected>1 Year</option>
+        <option value="2y">2 Years</option>
+        <option value="5y">5 Years</option>
+      </select>
+    </div>
+
+    <!-- Toggles -->
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">⚙️ Display Options</div>
+      <div class="toggle-group">
+        <div class="toggle-item">
+          <label for="toggle-indicators">Technical Indicators</label>
+          <label class="toggle-switch">
+            <input type="checkbox" id="toggle-indicators" data-toggle="indicators" checked>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+        <div class="toggle-item">
+          <label for="toggle-news">News Feed</label>
+          <label class="toggle-switch">
+            <input type="checkbox" id="toggle-news" data-toggle="news" checked>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+        <div class="toggle-item">
+          <label for="toggle-ai">AI Insights</label>
+          <label class="toggle-switch">
+            <input type="checkbox" id="toggle-ai" data-toggle="aiInsights" checked>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Compare Mode -->
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">⚖️ Compare Mode</div>
+      <div id="compare-chips" class="bank-chips"></div>
+    </div>
+
+    <!-- Stats -->
+    <div class="sidebar-section" style="margin-top: auto;">
+      <div class="sidebar-stat">
+        <div>
+          <div class="stat-value">1,247</div>
+          <div class="stat-label">Docs Indexed</div>
+        </div>
+      </div>
+      <div class="sidebar-stat" style="margin-top: 6px;">
+        <div>
+          <div class="stat-value" style="color: var(--green)">10</div>
+          <div class="stat-label">Banks Tracked</div>
+        </div>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- ═══════════ MAIN CONTENT ═══════════ -->
+  <main class="main-content">
+
+    <!-- Top Header -->
+    <header class="top-header">
+      <div class="header-left">
+        <h2>Financial Intelligence Platform</h2>
+        <span class="ai-badge">AI Powered</span>
+      </div>
+      <div class="header-right" style="display: flex; gap: 1rem; align-items: center;">
+        <button id="generate-report-btn" class="search-btn" style="padding: 6px 15px; border-radius: 8px; font-weight: 500;">📥 PDF Report</button>
+        <span class="header-status">
+          <span class="pulse-dot"></span>
+          Live
+        </span>
+        <span id="header-time" class="header-time"></span>
+      </div>
+    </header>
+
+    <!-- Tab Navigation -->
+    <nav class="tab-nav">
+      <button class="tab-btn active" data-tab="intelligence">🔷 Intelligence</button>
+      <button class="tab-btn" data-tab="market">📈 Market</button>
+      <button class="tab-btn" data-tab="ai-insights">🧠 AI Insights</button>
+      <button class="tab-btn" data-tab="news">📰 News Intelligence</button>
+      <button class="tab-btn" data-tab="compare">⚖️ Compare</button>
+      <button class="tab-btn" data-tab="scenarios">🔮 Scenario Analysis</button>
+      <button class="tab-btn" data-tab="research">🔍 Research (RAG)</button>
+    </nav>
+
+    <!-- Tab Panels -->
+    <div class="tab-panels">
+
+      <!-- 1. Intelligence Overview -->
+      <section id="panel-intelligence" class="tab-panel active">
+        <div id="intelligence-content">
+          <div class="loading-text"><div class="loading-spinner"></div> Loading intelligence overview...</div>
+        </div>
+      </section>
+
+      <!-- 2. Market -->
+      <section id="panel-market" class="tab-panel">
+        <div id="market-content">
+          <div class="loading-text"><div class="loading-spinner"></div> Loading market data...</div>
+        </div>
+      </section>
+
+      <!-- 3. AI Insights -->
+      <section id="panel-ai-insights" class="tab-panel">
+        <div id="ai-insights-content">
+          <div class="loading-text"><div class="loading-spinner"></div> Analyzing market signals...</div>
+        </div>
+      </section>
+
+      <!-- 4. News Intelligence -->
+      <section id="panel-news" class="tab-panel">
+        <div id="news-content">
+          <div class="loading-text"><div class="loading-spinner"></div> Fetching news intelligence...</div>
+        </div>
+      </section>
+
+      <!-- 5. Compare -->
+      <section id="panel-compare" class="tab-panel">
+        <div id="compare-content">
+          <div class="loading-text"><div class="loading-spinner"></div> Building comparison matrix...</div>
+        </div>
+      </section>
+
+      <!-- 6. Scenario Analysis -->
+      <section id="panel-scenarios" class="tab-panel">
+        <div id="scenarios-content">
+          <div class="loading-text"><div class="loading-spinner"></div> Initializing scenario engine...</div>
+        </div>
+      </section>
+
+      <!-- 7. Research (RAG) -->
+      <section id="panel-research" class="tab-panel">
+        <div id="research-content">
+          <div class="loading-text"><div class="loading-spinner"></div> Connecting to document store...</div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      FINALYTICS v3.0 — AI-Powered Financial Intelligence Platform · Built for institutional-grade analysis
+    </footer>
+
+  </main>
+
+</div>
+
+<!-- Scripts -->
+<script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="js/data.js?v=v3_plotly"></script>
+<script src="js/charts.js?v=v3_plotly"></script>
+<script src="js/app.js?v=v3_plotly"></script>
+
+</body>
+</html>
